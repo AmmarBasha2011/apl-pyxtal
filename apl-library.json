@@ -1,0 +1,20 @@
+{
+  "name": "pyxtal",
+  "package": "pyxtal",
+  "version": "1.0.0",
+  "title": "مكتبة pyxtal — مكتبة pyxtal للغة APL للغة APL",
+  "description": "مكتبة pyxtal للغة APL. كلمات عربية للغة APL تلف حزمة pyxtal.",
+  "entry": "pyxtal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyxtal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyxtal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyxtal"
+}
